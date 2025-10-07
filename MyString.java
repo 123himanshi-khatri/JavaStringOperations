@@ -29,7 +29,7 @@ public class MyString {
           if (temp.isEmpty()) return 0;
           //this is to count words in the string
           // Split by whitespace
-          // \s+ means one or more whitespace characters
+         
           
         String[] words = temp.split("\\s+");
         
